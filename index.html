@@ -11,14 +11,13 @@
     <!-- Header Section -->
 <header>
     <h1>NextByte Studio Internship Project</h1>
-    <button id="menu-btn" style="background:none; border:none; color:white; font-size:1.5rem; cursor:pointer; display:none;">☰</button>
-    <nav id="nav-menu">
+    <nav>
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#contact">Contact</a></li>
-            <li><button id="theme-toggle" style="background:#3498db; color:white; border:none; padding:5px 10px; cursor:pointer; border-radius:4px;">🌙 Mode</button></li>
+            <li><button id="theme-toggle">🌙 Dark Mode</button></li>
         </ul>
     </nav>
 </header>
@@ -48,18 +47,18 @@
         </section>
 
         <!-- Contact Section -->
-        <section id="contact">
+<section id="contact">
     <h2>Contact Us</h2>
-    <form id="contact-form" style="display: flex; flex-direction: column; gap: 10px; max-width: 400px; margin-top: 15px;">
+    <form id="contact-form">
         <div>
             <label for="name">Name:</label><br>
-            <input type="text" id="name" placeholder="Your Name" style="width: 100%; padding: 8px;">
+            <input type="text" id="name" placeholder="Enter your name">
         </div>
         <div>
             <label for="email">Email:</label><br>
-            <input type="email" id="email" placeholder="Your Email" style="width: 100%; padding: 8px;">
+            <input type="email" id="email" placeholder="Enter your email">
         </div>
-        <button type="submit" style="padding: 10px; background: #2c3e50; color: white; border: none; cursor: pointer;">Submit</button>
+        <button type="submit">Submit</button>
         <p id="form-msg" style="font-weight: bold; margin-top: 5px;"></p>
     </form>
 </section>
