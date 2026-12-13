@@ -1,39 +1,38 @@
 **NextByte Studio Frontend Web Development Internship**
 Welcome to my official internship repository for NextByte Studio.
 
-**Week 5: State Persistence & Interactive FAQ Accordion:**
-In Week 5, the focus was on saving user preferences in the browser and building interactive UI components to improve usability and user experience.
+**Week 5: Multi-Page Website:**
+In Week 5, the single-page layout was converted into a connected multi-page website while keeping the design, spacing, colors, and navigation consistent across every page.
 
-**What Was Added & Changed in Code:**
-**HTML Changes (index.html):**
+**What Was Added & Changed:**
+**Three Linked HTML Pages:**
 
-Added a new Internship Quick Info & FAQs section with five expandable question-and-answer items.
+Created separate pages for Home (index.html), About (about.html), and Services/Projects (services.html) linked together through the main navigation menu and internal page links.
 
-Added an FAQ navigation link in the header menu for quick access.
+**Consistent Design & Layout (style.css):**
 
-**CSS Changes (style.css):**
+Used a single shared stylesheet across all three pages so the header, navigation bar, spacing, light color scheme, card components, and footer remain uniform everywhere.
 
-Styled the FAQ accordion containers, question buttons, and hidden answer panels for both Light Mode and Dark Mode.
+**Active Navigation & Link/Image Verification (script.js):**
 
-Added flex-wrap support in the header and navigation bar so items adjust cleanly on smaller screens.
+Added automatic active link highlighting based on the open page.
 
-**JavaScript Changes (script.js):**
+Added interactive click feedback on the Services page cards and a fallback check for the preview image.
 
-Upgraded the Dark/Light mode toggle using localStorage so the selected theme stays saved even after refreshing the page.
+Verified all relative internal links and image paths across the project folder.
 
-Added accordion click event listeners so clicking any FAQ question smoothly expands or collapses its answer.
+**Project Files:**
+**index.html:** Home page with project overview, preview image, and links to all pages.
 
-Kept existing click alerts and client-side contact form validation working seamlessly alongside the new features.
+**about.html:** About page covering intern details and multi-page consistency checks.
 
-**Project Files**
-**index.html:** Updated with the FAQ section and navigation link.
+**services.html:** Services and focus areas page with interactive cards and quick navigation links.
 
-**style.css:** Updated with FAQ accordion styles, responsive header wrapping, and Dark Mode overrides.
+**style.css:** Shared stylesheet maintaining consistent colors, spacing, typography, and layout components across pages.
 
-**script.js:** Updated with localStorage theme persistence and FAQ accordion toggle logic.
+**script.js:** Shared JavaScript handling active navigation state, service card interactions, and image error handling.
 
 **Intern: Muhammad Samar**
-
 **Company: NextByte Studio**
 
 **Repository: https://github.com/muhammadsamar1042/nextbyte-frontend-internship**
