@@ -3,75 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NextByte Frontend Internship - Week 1</title>
+    <title>NextByte Frontend Internship</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- Header Section -->
-<header>
-    <h1>NextByte Studio Internship Project</h1>
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><button id="theme-toggle">🌙 Dark Mode</button></li>
-        </ul>
-    </nav>
-</header>
+    <header>
+        <h1>NextByte Studio Internship Project</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button type="button" id="theme-toggle">🌙 Dark Mode</button></li>
+            </ul>
+        </nav>
+    </header>
 
     <!-- Main Content Area -->
     <main>
-        <!-- Hero / Intro Section -->
+        <!-- Home Section -->
         <section id="home">
-            <h2>Welcome to My Project</h2>
-            <p>This professional web portfolio is developed as part of the Frontend Web Development Internship 
-                at NextByte Studio. It showcases progressive weekly milestones, ranging from semantic HTML5 
-                structures and responsive CSS layouts to advanced JavaScript DOM manipulations, event handling, 
-                dark mode interactivity, and client-side form validations.</p>
+            <h2>Welcome to My Internship Project</h2>
+            <p>This web project is developed as part of the Frontend Web Development Internship at NextByte Studio, covering semantic HTML5, responsive CSS3 layouts, DOM manipulation, event handling, theme persistence, and client-side form validation.</p>
         </section>
 
         <!-- About Section -->
         <section id="about">
             <h2>About Me</h2>
-            <p>I am learning modern web development practices including semantic structure, 
-                responsive design, and accessible interfaces.</p>
+            <p>I am Muhammad Samar, learning modern frontend web development practices including semantic structure, responsive design, accessible interfaces, and interactive JavaScript.</p>
         </section>
 
         <!-- Services Section -->
         <section id="services">
             <h2>Our Focus Areas</h2>
-            <ul>
-                <li>Semantic HTML Structure</li>
-                <li>Responsive Web Design</li>
-                <li>Clean Code & Accessibility</li>
-            </ul>
+            <div class="services-grid">
+                <ul>
+                    <li>Semantic HTML Structure</li>
+                    <li>Responsive Web Design</li>
+                    <li>JavaScript Interactivity & Validation</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- FAQ / Quick Info Section -->
+        <section id="faq">
+            <h2>Internship Quick Info</h2>
+            <div class="faq-item">
+                <button type="button" class="faq-question">How are weekly tasks tracked?</button>
+                <div class="faq-answer">
+                    <p>Each weekly task is updated in the GitHub repository with clean code, screenshots, and an updated README.md summary.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-question">What core features are included here?</button>
+                <div class="faq-answer">
+                    <p>Dark/Light theme toggle saved in localStorage, click alerts, interactive FAQ accordion, and contact form validation.</p>
+                </div>
+            </div>
         </section>
 
         <!-- Contact Section -->
-<section id="contact">
-    <h2>Contact Us</h2>
-    <form id="contact-form">
-        <div>
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" placeholder="Enter your name">
-        </div>
-        <div>
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" placeholder="Enter your email">
-        </div>
-        <button type="submit">Submit</button>
-        <p id="form-msg" style="font-weight: bold; margin-top: 5px;"></p>
-    </form>
-</section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+                <button type="submit">Submit</button>
+                <p id="form-msg"></p>
+            </form>
+        </section>
     </main>
 
     <!-- Footer Section -->
     <footer>
         <p>&copy; 2026 NextByte Studio Frontend Internship. All rights reserved.</p>
     </footer>
-<script src="script.js"></script>
+
+    <script src="script.js"></script>
 </body>
 </html>
