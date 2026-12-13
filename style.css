@@ -1,11 +1,11 @@
-/* --- Global Reset --- */
-{
+/* Global Reset */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* --- Body Styling --- */
+/* Body Styling */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
@@ -14,7 +14,7 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* --- Header Styling --- */
+/* Header Styling */
 header {
     background-color: #2c3e50;
     color: #fff;
@@ -22,6 +22,8 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 header nav ul {
@@ -29,6 +31,7 @@ header nav ul {
     display: flex;
     gap: 1.5rem;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 header nav ul li a {
@@ -42,18 +45,11 @@ header nav ul li a:hover {
     color: #3498db;
 }
 
-/* --- Main Layout --- */
+/* Main Layout */
 main {
     padding: 2rem;
     max-width: 1100px;
     margin: 0 auto;
-}
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 1.5rem;
-    margin-top: 1rem;
 }
 
 section {
@@ -61,39 +57,62 @@ section {
     padding: 2rem;
     margin-bottom: 1.5rem;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-    transition: background 0.3s ease, color 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* --- Footer Styling --- */
-footer {
-    text-align: center;
-    padding: 1.5rem;
-    background-color: #2c3e50;
+section h2 {
+    margin-bottom: 0.75rem;
+}
+
+#services ul {
+    padding-left: 1.25rem;
+}
+
+#services li {
+    margin-bottom: 0.4rem;
+}
+
+/* Theme Button Styling */
+#theme-toggle {
+    background: #3498db;
     color: #fff;
-    margin-top: 2rem;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
 }
 
-
-/* ==========================================
-   --- WEEK 4 ADDITIONS: Dark Mode & Form ---
-   ========================================== */
-
-/* Dark Mode Colors */
-body.dark-mode {
-    background-color: #1a1a1a !important;
-    color: #f9f9f9 !important;
+#theme-toggle:hover {
+    background: #2980b9;
 }
 
-body.dark-mode section {
-    background: #2d2d2d !important;
-    color: #f9f9f9 !important;
-    box-shadow: 0 2px 5px rgba(255,255,255,0.05);
+/* FAQ Accordion Styling */
+.faq-item {
+    margin-bottom: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
 }
 
-body.dark-mode header, 
-body.dark-mode footer {
-    background-color: #111 !important;
+.faq-question {
+    width: 100%;
+    text-align: left;
+    padding: 0.85rem 1rem;
+    background: #f1f4f8;
+    color: #222;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0.85rem 1rem;
+    background: #fafafa;
 }
 
 /* Contact Form Styling */
@@ -101,8 +120,14 @@ body.dark-mode footer {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    max-width: 400px;
+    max-width: 420px;
     margin-top: 15px;
+}
+
+#contact label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
 }
 
 #contact input {
@@ -113,39 +138,68 @@ body.dark-mode footer {
     font-size: 1rem;
 }
 
-body.dark-mode #contact input {
-    background-color: #444;
-    color: #fff;
-    border: 1px solid #666;
-}
-
 #contact button[type="submit"] {
     padding: 10px 15px;
     background: #2c3e50;
-    color: white;
+    color: #fff;
     border: none;
     border-radius: 5px;
     cursor: pointer;
     font-weight: bold;
-    transition: background 0.3s ease;
+    transition: background-color 0.3s ease;
 }
 
 #contact button[type="submit"]:hover {
     background: #3498db;
 }
 
-/* Theme Toggle Button Styling */
-#theme-toggle {
-    background: #3498db;
-    color: white;
-    border: none;
-    padding: 6px 12px;
-    cursor: pointer;
-    border-radius: 4px;
-    font-weight: 600;
-    transition: background 0.3s ease;
+#form-msg {
+    font-weight: bold;
+    margin-top: 5px;
 }
 
-#theme-toggle:hover {
-    background: #2980b9;
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #2c3e50;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+/* Dark Mode Overrides */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #f9f9f9;
+}
+
+body.dark-mode section {
+    background: #2d2d2d;
+    color: #f9f9f9;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #111;
+}
+
+body.dark-mode .faq-item {
+    border-color: #444;
+}
+
+body.dark-mode .faq-question {
+    background: #383838;
+    color: #f9f9f9;
+}
+
+body.dark-mode .faq-answer {
+    background: #242424;
+    color: #eaeaea;
+}
+
+body.dark-mode #contact input {
+    background-color: #444;
+    color: #fff;
+    border: 1px solid #666;
 }
