@@ -3,113 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NextByte Frontend Internship</title>
+    <title>Services &amp; Projects - NextByte Studio Internship</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Header Section -->
-    <header>
-        <h1>NextByte Studio Internship Project</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><button type="button" id="theme-toggle">🌙 Dark Mode</button></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container header-flex">
+            <a href="index.html" class="brand">NextByte Studio</a>
+            <nav aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main>
-        <!-- Home Section -->
-        <section id="home">
-            <h2>Welcome to My Internship Project</h2>
-            <p>This web project is developed as part of the Frontend Web Development Internship at NextByte Studio, covering semantic HTML5, responsive CSS3 layouts, DOM manipulation, event handling, theme persistence, and client-side form validation.</p>
-        </section>
-
-        <!-- About Section -->
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I am Muhammad Samar, learning modern frontend web development practices including semantic structure, responsive design, accessible interfaces, and interactive JavaScript.</p>
-        </section>
-
-        <!-- Services Section -->
-        <section id="services">
-            <h2>Our Focus Areas</h2>
-            <div class="services-grid">
-                <ul>
-                    <li>Semantic HTML Structure</li>
-                    <li>Responsive Web Design</li>
-                    <li>JavaScript Interactivity & Validation</li>
-                </ul>
-            </div>
-        </section>
-
-<!-- FAQ / Quick Info Section -->
-        <section id="faq">
-            <h2>Internship Quick Info & FAQs</h2>
-
-            <div class="faq-item">
-                <button type="button" class="faq-question">How are weekly tasks tracked and submitted?</button>
-                <div class="faq-answer">
-                    <p>Each weekly task is updated in the GitHub repository with clean code, live testing screenshots, an updated README.md summary, and a PDF report sent via email.</p>
+    <main class="container page-main">
+        <section class="card">
+            <h1>Services &amp; Focus Areas</h1>
+            <p>Click any item below to view a quick interactive confirmation:</p>
+            <div class="grid-cards">
+                <div class="mini-card service-item">
+                    <h3>Semantic HTML5</h3>
+                    <p>Clean multi-page structure with accessible landmarks and verified links.</p>
                 </div>
-            </div>
-
-            <div class="faq-item">
-                <button type="button" class="faq-question">What core technologies are used in this project?</button>
-                <div class="faq-answer">
-                    <p>This project uses semantic HTML5 for structure, CSS3 for layout and styling, and JavaScript for DOM manipulation, events, theme persistence, and form validation.</p>
+                <div class="mini-card service-item">
+                    <h3>Consistent CSS3</h3>
+                    <p>Uniform spacing, light color palette, and responsive layouts across every page.</p>
                 </div>
-            </div>
-
-            <div class="faq-item">
-                <button type="button" class="faq-question">How does the Dark and Light mode toggle work?</button>
-                <div class="faq-answer">
-                    <p>Clicking the theme toggle button switches the dark mode class on the page and saves your preference in localStorage so it stays active even after refreshing.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button type="button" class="faq-question">How is the contact form validated?</button>
-                <div class="faq-answer">
-                    <p>Before submission, JavaScript checks whether the Name and Email fields are filled and whether the email contains a valid format, then shows clear feedback messages.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button type="button" class="faq-question">How can I preview the website locally and on GitHub?</button>
-                <div class="faq-answer">
-                    <p>You can open index.html directly in a browser locally, or push all files to GitHub and enable GitHub Pages from the repository settings to view it live.</p>
+                <div class="mini-card service-item">
+                    <h3>JavaScript Interactivity</h3>
+                    <p>Shared client-side script for active navigation state and user interactions.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <form id="contact-form">
-                <div>
-                    <label for="name">Name:</label>
-                    <input type="text" id="name" placeholder="Enter your name">
-                </div>
-                <div>
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" placeholder="Enter your email">
-                </div>
-                <button type="submit">Submit</button>
-                <p id="form-msg"></p>
-            </form>
+        <section class="card">
+            <h2>Quick Page Links</h2>
+            <ul class="clean-list">
+                <li><a href="index.html">Back to Home</a></li>
+                <li><a href="about.html">Visit About</a></li>
+                <li><a href="services.html">Reload Services</a></li>
+            </ul>
         </section>
     </main>
 
-    <!-- Footer Section -->
-    <footer>
-        <p>&copy; 2026 NextByte Studio Frontend Internship. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 NextByte Studio Frontend Internship. All rights reserved.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
