@@ -7,12 +7,14 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header class="site-header">
         <div class="container header-flex">
             <a href="index.html" class="brand">NextByte Studio</a>
             <nav aria-label="Main Navigation">
                 <ul class="nav-list">
-                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="services.html">Services</a></li>
                 </ul>
@@ -20,12 +22,13 @@
         </div>
     </header>
 
-    <main class="container page-main">
+    <main id="main-content" class="container page-main">
         <section class="card">
             <h1>Welcome to My Multi-Page Project</h1>
-            <p>This website is developed for Week 5 of the Frontend Web Development Internship at NextByte Studio, featuring three linked pages with consistent navigation, spacing, colors, and reusable components.</p>
+            <p>This website is developed for the Frontend Web Development Internship at NextByte Studio, featuring three linked pages with consistent navigation, clean accessibility, and verified quality checks.</p>
             <div class="image-box">
-                <img src="banner.jpg" alt="Frontend Development Multi-Page Project Preview" id="hero-image">
+                <img src="banner.jpg" alt="Laptop workspace showing a multi-page frontend web development project" id="hero-image">
+                <p id="image-fallback" class="status-note" hidden>Preview image is not available in this folder. Add banner.jpg to display it.</p>
             </div>
         </section>
 
@@ -33,8 +36,8 @@
             <h2>Explore All Pages</h2>
             <ul class="clean-list">
                 <li><a href="index.html">Home Page</a> — Project introduction and overview</li>
-                <li><a href="about.html">About Page</a> — Intern background and consistency details</li>
-                <li><a href="services.html">Services &amp; Projects Page</a> — Core frontend focus areas</li>
+                <li><a href="about.html">About Page</a> — Intern background and accessibility checklist</li>
+                <li><a href="services.html">Services &amp; Projects Page</a> — Interactive focus areas</li>
             </ul>
         </section>
     </main>
