@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
-    // 1. Automatically highlight current active page in navigation
+    // 1. Highlight current active page safely
     const currentPage = window.location.pathname.split("/").pop() || "index.html";
     const navLinks = document.querySelectorAll(".nav-list a");
 
@@ -7,27 +7,36 @@ document.addEventListener("DOMContentLoaded", function () {
         const linkPage = link.getAttribute("href");
         if (linkPage === currentPage) {
             link.classList.add("active");
+            link.setAttribute("aria-current", "page");
         } else {
             link.classList.remove("active");
+            link.removeAttribute("aria-current");
         }
     });
 
-    // 2. Interactive alert on Services page cards
-    const serviceCards = document.querySelectorAll(".service-item");
-    serviceCards.forEach(function (card) {
-        card.addEventListener("click", function () {
-            const title = card.querySelector("h3");
-            if (title) {
-                alert("Selected Focus Area: " + title.textContent);
+    // 2. Keyboard-friendly service buttons with live feedback text (no annoying popups)
+    const serviceButtons = document.querySelectorAll(".service-item");
+    const feedback = document.querySelector("#service-feedback");
+
+    serviceButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            const title = btn.getAttribute("data-title") || "Focus Area";
+            if (feedback) {
+                feedback.textContent = "Selected: " + title;
             }
         });
     });
 
-    // 3. Fallback check if banner image is missing in folder
+    // 3. Clean image fallback if banner.jpg is missing
     const heroImage = document.querySelector("#hero-image");
+    const imageFallback = document.querySelector("#image-fallback");
+
     if (heroImage) {
         heroImage.addEventListener("error", function () {
-            heroImage.style.display = "none";
+            heroImage.hidden = true;
+            if (imageFallback) {
+                imageFallback.hidden = false;
+            }
         });
     }
 });
