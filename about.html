@@ -7,31 +7,33 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header class="site-header">
         <div class="container header-flex">
             <a href="index.html" class="brand">NextByte Studio</a>
             <nav aria-label="Main Navigation">
                 <ul class="nav-list">
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="about.html" class="active" aria-current="page">About</a></li>
                     <li><a href="services.html">Services</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main class="container page-main">
+    <main id="main-content" class="container page-main">
         <section class="card">
             <h1>About Me &amp; This Project</h1>
-            <p>I am Muhammad Samar, a Software Engineering student completing the Frontend Web Development Internship at NextByte Studio. My goal is to build clean, semantic, and consistent multi-page web interfaces.</p>
+            <p>I am Muhammad Samar, a Software Engineering student completing the Frontend Web Development Internship at NextByte Studio. My focus is building clean, accessible, and responsive multi-page web interfaces.</p>
         </section>
 
         <section class="card">
-            <h2>Multi-Page Consistency</h2>
+            <h2>Accessibility &amp; Quality Improvements</h2>
             <ul class="clean-list">
-                <li>Shared header, navigation bar, and footer across <a href="index.html">Home</a>, <a href="about.html">About</a>, and <a href="services.html">Services</a>.</li>
-                <li>Single shared stylesheet (<code>style.css</code>) for uniform spacing, typography, and light colors.</li>
-                <li>Verified relative internal links and image paths across the project folder.</li>
+                <li>Added skip-to-content link, descriptive labels, and clear focus outlines for keyboard users.</li>
+                <li>Maintained proper heading hierarchy (<code>h1</code> to <code>h2</code> to <code>h3</code>) on every page.</li>
+                <li>Checked all internal links (<a href="index.html">Home</a>, <a href="about.html">About</a>, <a href="services.html">Services</a>), image paths, and mobile layout overflow.</li>
             </ul>
         </section>
     </main>
