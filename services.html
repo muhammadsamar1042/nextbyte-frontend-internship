@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header class="site-header">
         <div class="container header-flex">
             <a href="index.html" class="brand">NextByte Studio</a>
@@ -14,30 +16,31 @@
                 <ul class="nav-list">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
-                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="services.html" class="active" aria-current="page">Services</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main class="container page-main">
+    <main id="main-content" class="container page-main">
         <section class="card">
             <h1>Services &amp; Focus Areas</h1>
-            <p>Click any item below to view a quick interactive confirmation:</p>
+            <p>Select any focus area below using your mouse or keyboard (Tab + Enter) to view details:</p>
             <div class="grid-cards">
-                <div class="mini-card service-item">
+                <button type="button" class="mini-card service-item" data-title="Semantic HTML5">
                     <h3>Semantic HTML5</h3>
-                    <p>Clean multi-page structure with accessible landmarks and verified links.</p>
-                </div>
-                <div class="mini-card service-item">
+                    <p>Clean multi-page structure with proper heading order, labels, and verified links.</p>
+                </button>
+                <button type="button" class="mini-card service-item" data-title="Consistent CSS3">
                     <h3>Consistent CSS3</h3>
-                    <p>Uniform spacing, light color palette, and responsive layouts across every page.</p>
-                </div>
-                <div class="mini-card service-item">
-                    <h3>JavaScript Interactivity</h3>
-                    <p>Shared client-side script for active navigation state and user interactions.</p>
-                </div>
+                    <p>Uniform spacing, light color palette, visible focus states, and zero horizontal overflow.</p>
+                </button>
+                <button type="button" class="mini-card service-item" data-title="Accessible JavaScript">
+                    <h3>Accessible JavaScript</h3>
+                    <p>Keyboard-friendly controls, live status feedback, and console-error-free scripts.</p>
+                </button>
             </div>
+            <p id="service-feedback" class="feedback-text" aria-live="polite"></p>
         </section>
 
         <section class="card">
