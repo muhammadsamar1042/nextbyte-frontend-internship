@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Application Demo — Muhammad Samar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-flex">
+            <a href="index.html" class="brand">Muhammad Samar</a>
+            <nav aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Projects</a></li>
+                    <li><a href="contact.html" class="active nav-cta" aria-current="page">Apply / Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container page-main">
+        <section class="card">
+            <h1>Contact &amp; Internship Application Demo</h1>
+            <p>Client-side demo only — no API keys, passwords, or private records are stored or transmitted.</p>
+
+            <form id="demo-form" class="form-grid" novalidate>
+                <div class="field">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="fullName" required placeholder="e.g. Ayesha Khan">
+                </div>
+
+                <div class="field">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="e.g. name@example.com">
+                </div>
+
+                <div class="field">
+                    <label for="track">Inquiry Track</label>
+                    <select id="track" name="track">
+                        <option value="Frontend Internship">Frontend Internship</option>
+                        <option value="DevOps Collaboration">DevOps Collaboration</option>
+                        <option value="Portfolio Feedback">Portfolio Feedback</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="message">Message / Summary</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Share your role, timeline, or question..."></textarea>
+                </div>
+
+                <div class="cta-row">
+                    <button type="submit" class="btn-primary">Submit Demo Request</button>
+                </div>
+
+                <p id="form-status" class="feedback-text" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Muhammad Samar — NextByte Studio Capstone Build.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
