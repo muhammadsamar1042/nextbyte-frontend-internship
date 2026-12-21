@@ -39,4 +39,3 @@ Clone or download the full repository so all files remain together in the root f
 
 **Intern:** **Muhammad Samar**  
 **Company:** **NextByte Studio**
-**Repository:** **https://github.com/muhammadsamar1042/nextbyte-frontend-internship**
