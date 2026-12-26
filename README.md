@@ -54,6 +54,7 @@ Official repository for my remote **Frontend Web Development Internship** at **N
 During my 8-week remote Frontend Web Development Internship at NextByte Studio, I built and deployed a responsive multi-page portfolio capstone (index.html, about.html, services.html, contact.html) using HTML5, CSS3, and JavaScript. Key highlights include a custom cosmic black-hole theme, accessibility and QA checks (skip links, ARIA landmarks, :focus-visible states, and zero horizontal overflow), image fallback handling, and a working client-side contact/application form demo powered by localStorage (no private data or secret keys). I hosted the final site live on GitHub Pages and documented the features, setup steps, and weekly/mobile screenshots in the repository.
 
 **How to Run**
+
 Clone or download the repository so all files stay together in the root folder, then open `index.html` in a browser or visit the live GitHub Pages URL below.
 
 - **Live Demo:** https://muhammadsamar1042.github.io/nextbyte-frontend-internship/
