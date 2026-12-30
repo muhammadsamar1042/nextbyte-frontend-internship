@@ -1,8 +1,8 @@
-**NextByte Studio — Frontend Web Development Internship (Final Portfolio)**
+**NextByte Studio — Frontend Web Development Internship (Final Portfolio):**
 
 Official repository for my remote **Frontend Web Development Internship** at **NextByte Studio**. This project evolved across weekly milestones—from semantic HTML5 pages and JavaScript interactivity to a responsive, accessible portfolio capstone deployed live via **GitHub Pages**.
 
-**Project Structure**
+**Project Structure:**
 - `index.html` — Home page with hero CTA, `banner.jpg` workspace preview, and capability cards
 - `about.html` — Background, internship focus, and technical stack overview
 - `services.html` — Interactive project highlights with keyboard-friendly controls
@@ -12,14 +12,15 @@ Official repository for my remote **Frontend Web Development Internship** at **N
 - `banner.jpg` — Root-level workspace preview image
 - `screenshots/` — Evidence folder containing weekly progress and final mobile preview captures
 
-**Features & Tools**
+**Features & Tools:**
 - **HTML5 & ARIA Accessibility:** Skip links, semantic landmarks, `aria-current="page"`, and descriptive `alt` text.
 - **CSS3 Cosmic Theme:** Translucent glass cards, amber/violet accents, sticky header, and `prefers-reduced-motion` support.
 - **JavaScript (`localStorage` Demo):** Client-side validation and confirmation without backend storage or API keys.
 - **GitHub Pages:** Static hosting from `main` branch (`/ (root)`).
 
-**Screenshots**
-**Weekly Milestones (Weeks 1–5)**
+**Screenshots:**
+
+**Weekly Milestones (Weeks 1–5):**
 - **Week 1 — Basic Semantic HTML:**
   - `screenshots/week1-preview.png` (Unstyled semantic HTML5 page with navigation, headings, Focus Areas list, and footer)
 - **Week 2 — Semantic HTML & CSS Layout:**
@@ -37,7 +38,7 @@ Official repository for my remote **Frontend Web Development Internship** at **N
 - **Week 5 — Multi-Page Architecture:**
   - `screenshots/week5-preview1.png` (Services & Focus Areas multi-page layout)
 
-**Final Capstone — Mobile Previews (Weeks 7–8)**
+**Final Capstone — Mobile Previews (Weeks 7–8):**
 - `screenshots/Home_Mobile_Preview1.png`
 - `screenshots/Home_Mobile_Preview2.jpg`
 - `screenshots/Home_Mobile_Preview3.png`
@@ -49,12 +50,13 @@ Official repository for my remote **Frontend Web Development Internship** at **N
 - `screenshots/Apply&Contact_Mobile_Preview3.png`
 - `screenshots/Apply&Contact_Mobile_Preview4.png`
 
-**Final Summary**
+**Final Summary:**
+During my 8-week remote Frontend Web Development Internship at NextByte Studio, I built and deployed a responsive multi-page portfolio capstone (`index.html`, `about.html`, `services.html`, `contact.html`) using HTML5, CSS3, and JavaScript. Key highlights include a custom cosmic black-hole theme, accessibility and QA checks (skip links, ARIA landmarks, `:focus-visible` states, and zero horizontal overflow), image fallback handling, and a working client-side contact/application form demo powered by `localStorage` (no private data or secret keys). I hosted the final site live on GitHub Pages and documented the features, setup steps, and weekly/mobile screenshots in the repository.
 
-During my 8-week remote Frontend Web Development Internship at NextByte Studio, I built and deployed a responsive multi-page portfolio capstone (index.html, about.html, services.html, contact.html) using HTML5, CSS3, and JavaScript. Key highlights include a custom cosmic black-hole theme, accessibility and QA checks (skip links, ARIA landmarks, :focus-visible states, and zero horizontal overflow), image fallback handling, and a working client-side contact/application form demo powered by localStorage (no private data or secret keys). I hosted the final site live on GitHub Pages and documented the features, setup steps, and weekly/mobile screenshots in the repository.
+**What I Learned:** 
+Through this internship, I learned how to structure semantic multi-page websites, implement responsive layouts and accessibility fundamentals (`ARIA`, `:focus-visible`, keyboard navigation), debug client-side JavaScript validation, and manage weekly progress with Git, GitHub, and GitHub Pages.
 
-**How to Run**
-
+**How to Run:**
 Clone or download the repository so all files stay together in the root folder, then open `index.html` in a browser or visit the live GitHub Pages URL below.
 
 - **Live Demo:** https://muhammadsamar1042.github.io/nextbyte-frontend-internship/
